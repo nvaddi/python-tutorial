@@ -9,4 +9,3 @@ x = test(10,5)
 print(x)
 
 print(test(20,2))
-   
