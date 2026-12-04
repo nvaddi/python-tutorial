@@ -6,13 +6,13 @@
 # close() is used to close the file
 
 # Writing data into a file
-# file = open("data.txt","w")
-# file.write("Welcome to python file handling programming")
-# file.close()
+file = open("data.txt","w")
+file.write("Welcome to python file handling programming")
+file.close()
 
 # Reading data from a file
-# file = open("data.txt","r")
-# print("Reading file content: ",file.read())
+file = open("data.txt","r")
+print("Reading file content: ",file.read())
 
 # Appending data to a file
 file = open("data.txt","a")
