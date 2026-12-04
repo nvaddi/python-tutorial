@@ -32,3 +32,6 @@ print("Even numbers: ",num_list)
 
 num_list = [i for i in range(1,11) if i % 2 == 1]
 print("Odd numbers: ",num_list)
+
+num_list = [i for i in range(1,11) if i % 2 == 0 and i > 5]
+print("Even numbers greater than 5: ",num_list)

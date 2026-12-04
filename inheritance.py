@@ -15,6 +15,6 @@ class Tester(Employee):
 dev = Developer()
 dev.work()
 
-t = Tester()
-t.work()
-t.test()
+test = Tester()
+test.work()
+test.test()

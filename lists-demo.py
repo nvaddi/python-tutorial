@@ -19,4 +19,3 @@ print("After remove ", numbers)
 #Assign at particular index
 numbers[1] = 150
 print("After assignment ", numbers)
-
